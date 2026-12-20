@@ -21,3 +21,7 @@ A lista oficial de skills, com quando usar cada uma, fica na seção **Skills** 
 3. Registre a skill em dois lugares: na tabela da seção **Skills** do `AGENTS.md`, para o agente saber quando usá-la, e na tabela de skills do `README.md`, para o estudante saber que ela existe.
 
 Mantenha a skill curta e direta. Ela é lida pelo agente a cada uso, então cada linha a mais custa tokens.
+
+| Skill | Descrição | Caminho |
+|---|---|---|
+| Análise de vulnerabilidades | Analisa código, aplicações e configurações com foco em contexto, risco e correção | `vulnerability-analysis/SKILL.md` |
